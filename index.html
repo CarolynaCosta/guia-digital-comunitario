@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Guia Digital Comunitário - Informações úteis sobre saúde, educação, eventos e oportunidades."
+  />
+
+  <title>Guia Digital Comunitário</title>
+
+  <link rel="stylesheet" href="css/style.css" />
+
+  <link
+    rel="preconnect"
+    href="https://fonts.googleapis.com"
+  />
+  <link
+    rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin
+  />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+</head>
+<body>
+
+  <!-- ACESSIBILIDADE -->
+  <a href="#conteudo" class="skip-link">Pular para o conteúdo</a>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container nav-container">
+
+      <div class="logo">
+        <span>🌍</span>
+        <h1>Guia Comunitário</h1>
+      </div>
+
+      <button
+        class="menu-btn"
+        id="menuBtn"
+        aria-label="Abrir menu"
+        aria-expanded="false"
+      >
+        ☰
+      </button>
+
+      <nav class="nav" id="navMenu">
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#eventos">Eventos</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="container hero-content">
+
+      <div class="hero-text">
+        <span class="badge">Projeto Social</span>
+
+        <div class="hero-image">
+            <img
+              src="img/hero-community.jpg"
+              alt="Comunidade unida com serviços sociais e oportunidades"
+            />
+        </div>
+
+        <h2>
+          Informações úteis para a sua comunidade em um só lugar.
+        </h2>
+
+        <p>
+          Descubra serviços públicos, cursos gratuitos, eventos,
+          oportunidades e contatos importantes para moradores e estudantes.
+        </p>
+
+        <a href="#servicos" class="btn-primary">
+          Explorar serviços
+        </a>
+      </div>
+
+      <div class="hero-card">
+        <div class="status-card">
+          <h3>+100 Recursos</h3>
+          <p>Conteúdos organizados para ajudar a comunidade.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- BUSCA -->
+  <section class="search-section">
+    <div class="container">
+
+      <div class="search-box">
+        <label for="searchInput" class="sr-only">
+          Buscar serviços
+        </label>
+
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Buscar serviços, cursos ou eventos..."
+        />
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <main id="conteudo">
+
+    <section class="services" id="servicos">
+      <div class="container">
+
+        <div class="section-title">
+          <h2>Serviços e Informações</h2>
+          <p>
+            Recursos úteis disponíveis para a comunidade local.
+          </p>
+        </div>
+
+        <div class="cards" id="cardsContainer">
+
+          <!-- CARD -->
+          <article class="card">
+            <div class="card-icon">🏥</div>
+
+            <h3>Postos de Saúde</h3>
+
+            <p>
+              Consulte endereços, horários de atendimento e contatos de emergência.
+            </p>
+
+            <a href="#">Saiba mais</a>
+          </article>
+
+          <!-- CARD -->
+          <article class="card">
+            <div class="card-icon">📚</div>
+
+            <h3>Cursos Gratuitos</h3>
+
+            <p>
+              Oportunidades de capacitação profissional e oficinas gratuitas.
+            </p>
+
+            <a href="#">Saiba mais</a>
+          </article>
+
+          <!-- CARD -->
+          <article class="card">
+            <div class="card-icon">💼</div>
+
+            <h3>Vagas e Estágios</h3>
+
+            <p>
+              Informações sobre empregos, estágios e oportunidades locais.
+            </p>
+
+            <a href="#">Saiba mais</a>
+          </article>
+
+          <!-- CARD -->
+          <article class="card">
+            <div class="card-icon">🎉</div>
+
+            <h3>Eventos Comunitários</h3>
+
+            <p>
+              Acompanhe ações sociais, feiras e atividades culturais da região.
+            </p>
+
+            <a href="#">Saiba mais</a>
+          </article>
+
+          <!-- CARD -->
+          <article class="card">
+            <div class="card-icon">⚖️</div>
+
+            <h3>Serviços Públicos</h3>
+
+            <p>
+              Informações sobre documentos, assistência social e atendimento.
+            </p>
+
+            <a href="#">Saiba mais</a>
+          </article>
+
+          <!-- CARD -->
+          <article class="card">
+            <div class="card-icon">📍</div>
+
+            <h3>Contatos Úteis</h3>
+
+            <p>
+              Telefones importantes da comunidade e serviços essenciais.
+            </p>
+
+            <a href="#">Saiba mais</a>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- EVENTOS -->
+    <section class="events" id="eventos">
+      <div class="container">
+
+        <div class="section-title">
+          <h2>Próximos Eventos</h2>
+          <p>
+            Fique por dentro das atividades da comunidade.
+          </p>
+        </div>
+
+        <div class="event-list">
+
+          <div class="event-item">
+            <div>
+              <h3>Feira de Empregabilidade</h3>
+              <p>20 de Maio • Centro Comunitário</p>
+            </div>
+
+            <span>09h às 16h</span>
+          </div>
+
+          <div class="event-item">
+            <div>
+              <h3>Workshop de Tecnologia</h3>
+              <p>25 de Maio • Universidade</p>
+            </div>
+
+            <span>14h às 18h</span>
+          </div>
+
+          <div class="event-item">
+            <div>
+              <h3>Ação Social de Saúde</h3>
+              <p>30 de Maio • Praça Central</p>
+            </div>
+
+            <span>08h às 13h</span>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="contact" id="contato">
+      <div class="container">
+
+        <div class="section-title">
+          <h2>Entre em Contato</h2>
+          <p>
+            Envie sugestões ou dúvidas para nossa equipe.
+          </p>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+
+          <div class="form-group">
+            <label for="nome">Nome</label>
+
+            <input
+              type="text"
+              id="nome"
+              placeholder="Digite seu nome"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="email">E-mail</label>
+
+            <input
+              type="email"
+              id="email"
+              placeholder="Digite seu e-mail"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="mensagem">Mensagem</label>
+
+            <textarea
+              id="mensagem"
+              rows="5"
+              placeholder="Digite sua mensagem"
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn-primary">
+            Enviar mensagem
+          </button>
+
+          <p id="formMessage"></p>
+
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+
+      <p>
+        © 2026 Guia Digital Comunitário • Projeto de Extensão Frontend
+      </p>
+
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+
+</body>
+</html>
